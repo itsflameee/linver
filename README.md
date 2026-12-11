@@ -37,3 +37,34 @@ or
 ```bash
 paru -S linver 
 ```
+
+## Build
+### any distro:
+1. install build dependencies:
+*Arch-based*:
+```bash
+sudo pacman -S base-devel cmake ninja qt6-base
+```
+
+*Debian-based*:
+```bash
+sudo apt update && sudo apt install -y build-essential cmake ninja-build qt6-base-dev
+```
+
+*Fedora*:
+```bash
+sudo dnf install -y gcc-c++ cmake ninja-build qt6-qtbase-devel
+```
+
+2. clone and build [linver](https://github.com/itsflameee/linver):
+```bash
+git clone https://github.com/itsflameee/linver.git
+cd linver
+cmake -B build -G Ninja
+cmake --build build
+```
+
+3. run linver:
+```bash
+./build/linver
+```
